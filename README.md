@@ -1,0 +1,1 @@
+A normal queue uses a list with a fixed size. When you remove items, empty spots appear, but they can’t be reused unless you shift things. A circular queue fixes this by looping around so the empty spots can be used again. A linked list queue uses connected nodes, so it can grow as much as needed, but it takes a little extra memory to keep track of the links.
